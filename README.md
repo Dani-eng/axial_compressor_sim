@@ -9,3 +9,9 @@ The script follows the following steps:
 3. Calls calculate_stage to calculate the stage results.
 4. Prints blade speed, outlet temperature, specific work, outlet tangential velocity, and inlet and outlet flow angles.
 5. Calls plotting functions to show the velocity triangles and stage changes.
+
+List of main functions used:
+- StageInputs: represents the inputs loaded from JSON.
+- calculate_stage(inputs): calculates the stage results.
+- plot_velocity_triangles(inputs, results): plots velocity triangles.
+- plot_stage_changes(inputs, results): plots stage changes.  
